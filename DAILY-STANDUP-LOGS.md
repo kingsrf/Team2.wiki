@@ -1,6 +1,29 @@
-### 11/27/2024
+
+
+### 11/25/2024 
 
 King: 
+
+Lorraine:
+
+Safia:
+
+DK:
+
+### 11/26/2024 
+
+King: 
+
+Lorraine:
+
+Safia:
+
+DK:
+
+### 11/27/2024
+
+King:
+
 
 Lorraine:
 - I was working on the Description of the park yesterday.
@@ -11,16 +34,6 @@ Lorraine:
 Safia:
 
 DK: 
-
-### 11/28/2024 
-
-King: 
-
-Lorraine:
-
-Safia:
-
-DK:
 
 
 
