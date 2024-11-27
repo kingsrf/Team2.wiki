@@ -1,3 +1,23 @@
+### 11/23/2024 
+
+King: 
+
+Lorraine:
+
+Safia:
+
+DK:
+
+
+### 11/24/2024 
+
+King: 
+
+Lorraine:
+
+Safia:
+
+DK:
 
 
 ### 11/25/2024 
