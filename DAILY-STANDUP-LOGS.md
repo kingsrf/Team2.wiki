@@ -43,6 +43,9 @@ DK:
 ### 11/27/2024
 
 King:
+-Was wor feature that allows users to reserve or purchase these items through the Rampart Ridge page (Shopping cart - pop-up for succesful order)
+- Copmpleted this task.
+- Had no major blocks.
 
 
 Lorraine:
