@@ -53,9 +53,7 @@ Lorraine:
 - I completed the description task today in the morning with the help of King and Safia
 - I was blocked on terminal part on pushing the commit changes.
 
-
 Safia:
--
 
 DK:
 
