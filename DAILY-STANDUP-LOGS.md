@@ -43,7 +43,7 @@ DK:
 ### 11/27/2024
 
 King:
--Was wor feature that allows users to reserve or purchase these items through the Rampart Ridge page (Shopping cart - pop-up for succesful order)
+- Was wor feature that allows users to reserve or purchase these items through the Rampart Ridge page (Shopping cart - pop-up for succesful order)
 - Copmpleted this task.
 - Had no major blocks.
 
@@ -57,13 +57,47 @@ Lorraine:
 Safia:
 -
 
+DK:
+
+### 11/29/2024
+
+King:
+
+Lorraine:
+
+Safia:
+
 DK: 
 
-## 12/01/2024
+### 11/30/2024
+
+King:
+
+Lorraine:
+
+Safia:
+
+DK:
+
+### 12/01/2024
 
 Lorraine: 
 
 - Added Safety tips and recommended visit time for Rampart Ridge. 
 
+King:
 
+Safia:
+
+DK:
+
+### 12/02/2024
+
+King:
+
+Lorraine:
+
+Safia:
+
+DK:
 
