@@ -59,6 +59,11 @@ Safia:
 
 DK: 
 
+## 12/01/2024
+
+Lorraine: 
+
+- Added Safety tips and recommended visit time for Rampart Ridge. 
 
 
 
