@@ -119,7 +119,9 @@ King:
 
 Lorraine:
 
-Safia:
+Safia: 
+- Created slide show explaining how Kanban is used in our project.
+
 
 DK:
 
