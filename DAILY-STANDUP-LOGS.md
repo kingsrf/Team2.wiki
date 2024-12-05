@@ -54,6 +54,10 @@ Lorraine:
 - I was blocked on terminal part on pushing the commit changes.
 
 Safia:
+- Updated the Visitor Information section to improve the content and user experience.
+- Added three high-quality images of Ranger Falls with the help of King.
+- Ensured the images matched the website theme and improved its overall appearance. 
+
 
 DK:
 
@@ -127,4 +131,4 @@ Lorraine:
 
 Safia:
 
-DK:
+DK
