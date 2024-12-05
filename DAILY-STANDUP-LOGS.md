@@ -121,6 +121,7 @@ Lorraine:
 
 Safia: 
 - Created slide show explaining how Kanban is used in our project.
+- I added notes under the Resources and Reading Materials slide to provide additional context and details.
 
 
 DK:
